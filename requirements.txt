@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+python-dotenv
+twilio
+anthropic
+cryptography
+bcrypt
+apscheduler
+sqlalchemy
+pillow
+requests
+python-multipart
+rapidfuzz
+pymupdf       
+openpyxl      
+pydub         
+openai        
